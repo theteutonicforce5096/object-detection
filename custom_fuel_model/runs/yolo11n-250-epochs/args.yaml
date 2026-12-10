@@ -13,7 +13,7 @@ cache: false
 device: "0"
 workers: 8
 project: /content/object-detection/custom_fuel_model/runs
-name: yolo11n-250-epochs
+name: yolo11n-250-epochs-2
 exist_ok: false
 pretrained: true
 cls_remap: true
@@ -93,9 +93,9 @@ dlog: 1.0
 dgrad: 0.5
 dlam: 1.0
 nbs: 64
-hsv_h: 0.015
+hsv_h: 0
 hsv_s: 0
-hsv_v: 0
+hsv_v: 0.4
 degrees: 15
 translate: 0.1
 scale: 0.5
@@ -112,5 +112,5 @@ copy_paste_mode: flip
 auto_augment: randaugment
 erasing: 0.4
 cfg: null
-tracker: tracktrack.yaml
-save_dir: /content/object-detection/custom_fuel_model/runs/yolo11n-250-epochs
+tracker: ultralytics-tracker.yaml
+save_dir: /content/object-detection/custom_fuel_model/runs/yolo11n-250-epochs-2
